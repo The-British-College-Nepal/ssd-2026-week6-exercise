@@ -3,41 +3,25 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [░░░░░░░░░░░░░░░░░░] Step 0 of 3 (Waiting for Issue #1)
+Progress: [████████████░░░░░░] Step 2 of 3 (Issue #2 Active)
 ```
 
 ---
 
-> [!IMPORTANT]
-> ### 🏷️ Repository Creation & Naming Convention
-> Before writing any code, create your own copy of this lab repository:
-> 1. Click the green **"Use this template"** ➡️ **"Create a new repository"** button at the top right of this page.
-> 2. **Owner:** Select **`The-British-College-Nepal`** (or your own GitHub account).
-> 3. **Repository Name:** You **MUST** strictly follow this exact naming format:
->    ```text
->    <your-name>-ssd-2026-week6-exercise
->    ```
->    * ✅ **Correct Examples:** `sudan-ssd-2026-week6-exercise`, `crystal-ssd-2026-week6-exercise`, `garima-ssd-2026-week6-exercise`
->    * ❌ **Incorrect Examples:** `week6`, `collections`, `lab6`.
-> 4. **Visibility:** Select **Public** and click **"Create repository"**.
+## 🎉 Task 1 Closed! New Ticket Opened in Issues!
 
----
+Great job implementing `NameManager` and safe `Iterator` removal! GitHub Actions has closed Task 1 and opened **`[Task 2] Implement Two-Stack NumberSorter`** in your **[Issues](../../issues)** tab.
 
-## 🚀 New Workflow This Week: GitHub Issues & Pull Requests!
-
-In previous weeks, your instructions were written directly in this `README.md`. Starting today, you will master the **real-world industry workflow**:
-
-> **GitHub Issue (Task) $\rightarrow$ Feature Branch $\rightarrow$ Code & JUnit Tests $\rightarrow$ Pull Request / Merge to `main` $\rightarrow$ Automated Issue Closure**
-
-### How to Receive Your First Task (Issue #1):
-Clone your new repository and run `./start_exercise.sh` (or manually click **Actions** $\rightarrow$ **SSD Week 6: Issue-Driven Collections Lab** $\rightarrow$ **Run workflow** on GitHub):
-
-```bash
-git clone https://github.com/The-British-College-Nepal/<your-name>-ssd-2026-week6-exercise.git
-cd <your-name>-ssd-2026-week6-exercise
-./start_exercise.sh
-```
-
-Within ~15 seconds, **GitHub Actions will automatically open Issue #1** in your repository's **Issues** tab and update this README!
-
-👉 Go to the **[Issues](../../issues)** tab on GitHub to read your assigned task!
+### Your Workflow for Task 2:
+1. Sync your local `main` branch and create a new feature branch:
+   ```bash
+   git checkout main
+   git pull origin main
+   git checkout -b fix/issue-2-number-sorter
+   ```
+2. Open the **[Issues](../../issues)** tab and read **Task 2**.
+3. Implement [`src/main/java/collections/NumberSorter.java`](src/main/java/collections/NumberSorter.java) and test locally:
+   ```bash
+   mvn test -Dtest=Step1NameManagerTest,Step2NumberSorterTest
+   ```
+4. Commit, push your branch, and merge into `main` (via Pull Request or local merge) to close Task 2 and unlock **Task 3**!
